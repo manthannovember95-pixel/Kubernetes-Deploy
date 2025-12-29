@@ -1,4 +1,4 @@
-# Flask on Kubernetes: Helm + Ingress + HPA (Interview-Strong)
+# Flask on Kubernetes: Helm + Ingress + HPA
 
 This repo shows how to run a Flask API on Kubernetes using:
 - **Docker** image
