@@ -46,7 +46,7 @@ curl -s http://localhost/health
 - `scripts/` helpers
 - `app/` Flask API + tests
 
-## Interview notes
+## Notes
 - Helm release strategy
 - Probes for safe deployments
 - HPA concept (CPU-based)
